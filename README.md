@@ -3,6 +3,10 @@
 **Científico de Datos | Analista de Datos & Business Intelligence**  
 📍 Bogotá D.C., Colombia &nbsp;·&nbsp; 🎓 Egresado de Ciencia de Datos — Universidad Externado de Colombia (tesis aprobada)
 
+[![Portafolio Web](https://img.shields.io/badge/Portafolio%20Web-nicoicata.github.io-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://nicoicata.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nicolas--oicata--corredor-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolas-oicata-corredor/)
+[![Email](https://img.shields.io/badge/Email-nicolasoc8%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nicolasoc8@gmail.com)
+
 ---
 
 ### 👋 Sobre mí
